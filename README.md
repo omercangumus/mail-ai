@@ -3,7 +3,6 @@
 [English](#english) | [Türkçe](#türkçe)
 
 ---
-
 # English
 
 Provide a company/person name → AI **researches** them, writes a **personalized email**, **finds the email address** (if available), and **sends** it. You can also send bulk emails. The sending part works **even without AI**.
